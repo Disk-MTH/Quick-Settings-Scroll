@@ -3,6 +3,15 @@
 All notable changes to this project will be documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.1] - unreleased
+
+### Fixed
+- Keep Quick Settings within the active monitor's work area when Hide Top Bar
+  reveals the panel.
+- Let TouchUp handle swipes when Quick Settings cannot scroll in that direction.
+- Support touch scrolling in the grid and open submenus. Preserve mouse-wheel
+  scrolling and edge fades on open submenu cards.
+
 ## [1.1.0] - 2026-10-08
 
 ### Added
