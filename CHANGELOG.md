@@ -11,6 +11,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Let TouchUp handle swipes when Quick Settings cannot scroll in that direction.
 - Support touch scrolling in the grid and open submenus. Preserve mouse-wheel
   scrolling and edge fades on open submenu cards.
+- Scroll content right up to the popup's edges. It was cut off short of them by
+  the popup's own padding, leaving an empty strip at the top and bottom.
 
 ## [1.1.0] - 2026-10-08
 
