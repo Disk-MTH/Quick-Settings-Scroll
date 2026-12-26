@@ -10,3 +10,11 @@
 .qs-scroll-view {
     -st-vfade-offset: 24px;
 }
+
+/* Submenu cards under Blur my Shell, which are not blurred themselves so that
+ * they can fade (see _setBlurSkipped). This is what its default blur made of
+ * them: the popup behind at 60% brightness, under 8% of white. */
+.bms-popup-background-dark .quick-toggle-menu.bms-popup-blur-skip,
+.bms-popup-surface-dark .quick-toggle-menu.bms-popup-blur-skip {
+    background: rgba(46, 46, 46, 0.45) !important;
+}

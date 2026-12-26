@@ -6,6 +6,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [1.1.1] - unreleased
 
 ### Fixed
+- Fade open submenu cards completely when Blur my Shell is enabled. Their blur
+  was left behind as a hard-edged box at the scrolled edges.
 - Keep Quick Settings within the active monitor's work area when Hide Top Bar
   reveals the panel.
 - Let TouchUp handle swipes when Quick Settings cannot scroll in that direction.
