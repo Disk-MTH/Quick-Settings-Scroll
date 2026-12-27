@@ -8,6 +8,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Fixed
 - Reach the end of a submenu that holds a scrollable list, such as Tailscale's
   node list. The menu stopped scrolling short of it by up to the list's height.
+- Keep scrolling the menu once a list under the pointer reaches its end, rather
+  than stopping there.
 
 ## [1.1.2] - 2026-12-27
 
