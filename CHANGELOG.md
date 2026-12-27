@@ -3,18 +3,23 @@
 All notable changes to this project will be documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [1.1.1] - unreleased
+## [1.1.2] - 2026-12-27
 
 ### Fixed
-- Fade open submenu cards completely when Blur my Shell is enabled. Their blur
-  was left behind as a hard-edged box at the scrolled edges.
+- Scroll content right up to the popup's edges. It was cut off short of them by
+  the popup's own padding, leaving an empty strip at the top and bottom.
+- Fade open submenu cards completely when Blur my Shell is enabled (dark and
+  light styles). Their blur was left behind as a hard-edged box at the scrolled
+  edges.
+
+## [1.1.1] - 2026-12-14
+
+### Fixed
 - Keep Quick Settings within the active monitor's work area when Hide Top Bar
   reveals the panel.
 - Let TouchUp handle swipes when Quick Settings cannot scroll in that direction.
 - Support touch scrolling in the grid and open submenus. Preserve mouse-wheel
   scrolling and edge fades on open submenu cards.
-- Scroll content right up to the popup's edges. It was cut off short of them by
-  the popup's own padding, leaving an empty strip at the top and bottom.
 
 ## [1.1.0] - 2026-10-08
 
